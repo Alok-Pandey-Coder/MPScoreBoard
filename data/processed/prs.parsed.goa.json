@@ -2,13 +2,13 @@
   "source": {
     "name": "PRS Legislative Research MP Track",
     "url": "https://prsindia.org/mptrack/18th-lok-sabha",
-    "capture": "data/raw/prs.goa.2026-11-01",
-    "retrieved_at": "2026-11-01",
+    "capture": "data/raw/prs.goa.2026-12-06",
+    "retrieved_at": "2026-12-06",
     "parser": "scripts/03_parse_prs.py"
   },
   "records": [
     {
-      "file": "data/raw/prs.goa.2026-11-01/shripad-yesso-naik.html",
+      "file": "data/raw/prs.goa.2026-12-06/shripad-yesso-naik.html",
       "source_url": "https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik",
       "name": "Shripad Yesso Naik",
       "state": "Goa",
@@ -18,13 +18,13 @@
       "term_start": "09-06-2024",
       "term_end": "In Office",
       "term_number": "Sixth Term",
-      "age": "73",
+      "age": "74",
       "gender": "Male",
       "education": "Graduate",
       "is_minister": true,
       "performance_status": "not_applicable",
       "coverage_from": "24-06-2024",
-      "coverage_to": "13-08-2026",
+      "coverage_to": "03-12-2026",
       "metrics": {
         "attendance_pct": {
           "raw": {
@@ -70,7 +70,7 @@
       "licence": "CC BY 4.0"
     },
     {
-      "file": "data/raw/prs.goa.2026-11-01/viriato-fernandes.html",
+      "file": "data/raw/prs.goa.2026-12-06/viriato-fernandes.html",
       "source_url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes",
       "name": "Viriato Fernandes",
       "state": "Goa",
@@ -86,7 +86,7 @@
       "is_minister": false,
       "performance_status": "reported",
       "coverage_from": "24-06-2024",
-      "coverage_to": "13-08-2026",
+      "coverage_to": "03-12-2026",
       "metrics": {
         "attendance_pct": {
           "raw": {
@@ -100,13 +100,13 @@
         },
         "debates": {
           "raw": {
-            "mp": "28",
-            "national_average": "21.5",
-            "state_average": "28"
+            "mp": "29",
+            "national_average": "21.7",
+            "state_average": "29"
           },
-          "mp": 28,
-          "national_average": 21.5,
-          "state_average": 28
+          "mp": 29,
+          "national_average": 21.7,
+          "state_average": 29
         },
         "questions": {
           "raw": {
