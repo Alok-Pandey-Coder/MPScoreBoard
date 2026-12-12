@@ -12,10 +12,10 @@
       "identity_source": {
         "name": "Lok Sabha, Digital Sansad member API",
         "url": "https://sansad.in/api_ls/member?loksabha=18&page=1&size=100&state=Goa",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-12"
       },
       "prs": {
-        "file": "data/raw/prs.goa.2026-11-01/viriato-fernandes.html",
+        "file": "data/raw/prs.goa.2026-12-12/viriato-fernandes.html",
         "source_url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes",
         "name": "Viriato Fernandes",
         "state": "Goa",
@@ -31,7 +31,7 @@
         "is_minister": false,
         "performance_status": "reported",
         "coverage_from": "24-06-2024",
-        "coverage_to": "13-08-2026",
+        "coverage_to": "03-12-2026",
         "metrics": {
           "attendance_pct": {
             "raw": {
@@ -45,13 +45,13 @@
           },
           "debates": {
             "raw": {
-              "mp": "28",
-              "national_average": "21.5",
-              "state_average": "28"
+              "mp": "29",
+              "national_average": "21.7",
+              "state_average": "29"
             },
-            "mp": 28,
-            "national_average": 21.5,
-            "state_average": 28
+            "mp": 29,
+            "national_average": 21.7,
+            "state_average": 29
           },
           "questions": {
             "raw": {
@@ -77,8 +77,8 @@
         "licence": "CC BY 4.0",
         "term_start_iso": "2024-06-09",
         "coverage_from_iso": "2024-06-24",
-        "coverage_to_iso": "2026-08-13",
-        "retrieved_at": "2026-11-01"
+        "coverage_to_iso": "2026-12-03",
+        "retrieved_at": "2026-12-12"
       },
       "sansad": {
         "mpsno": 5710,
@@ -88,7 +88,7 @@
         "no_of_terms": 1,
         "reservation": "GEN",
         "url": "https://sansad.in/api_ls/member/5710",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-12"
       },
       "normalisation_notes": [
         "Identity (name, seat, party) from the official Digital Sansad member API, the identity master for Goa (no reviewed state government roster).",
@@ -108,10 +108,10 @@
       "identity_source": {
         "name": "Lok Sabha, Digital Sansad member API",
         "url": "https://sansad.in/api_ls/member?loksabha=18&page=1&size=100&state=Goa",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-12"
       },
       "prs": {
-        "file": "data/raw/prs.goa.2026-11-01/shripad-yesso-naik.html",
+        "file": "data/raw/prs.goa.2026-12-12/shripad-yesso-naik.html",
         "source_url": "https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik",
         "name": "Shripad Yesso Naik",
         "state": "Goa",
@@ -121,13 +121,13 @@
         "term_start": "09-06-2024",
         "term_end": "In Office",
         "term_number": "Sixth Term",
-        "age": "73",
+        "age": "74",
         "gender": "Male",
         "education": "Graduate",
         "is_minister": true,
         "performance_status": "not_applicable",
         "coverage_from": "24-06-2024",
-        "coverage_to": "13-08-2026",
+        "coverage_to": "03-12-2026",
         "metrics": {
           "attendance_pct": {
             "raw": {
@@ -173,8 +173,8 @@
         "licence": "CC BY 4.0",
         "term_start_iso": "2024-06-09",
         "coverage_from_iso": "2024-06-24",
-        "coverage_to_iso": "2026-08-13",
-        "retrieved_at": "2026-11-01"
+        "coverage_to_iso": "2026-12-03",
+        "retrieved_at": "2026-12-12"
       },
       "sansad": {
         "mpsno": 273,
@@ -184,7 +184,7 @@
         "no_of_terms": 6,
         "reservation": "GEN",
         "url": "https://sansad.in/api_ls/member/273",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-12"
       },
       "normalisation_notes": [
         "Identity (name, seat, party) from the official Digital Sansad member API, the identity master for Goa (no reviewed state government roster)."
