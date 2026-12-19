@@ -75,7 +75,7 @@ Computed over reported, non-minister records with non-null values.
 | Delhi | questions | 6 | 172.0 | 172 | ok |
 | Delhi | private_member_bills | 6 | 0.5 | 0.5 | ok |
 | Goa | attendance_pct | 1 | 87.0 | 87 | ok |
-| Goa | debates | 1 | 28.0 | 28 | ok |
+| Goa | debates | 1 | 29.0 | 29 | ok |
 | Goa | questions | 1 | 84.0 | 84 | ok |
 | Goa | private_member_bills | 1 | 1.0 | 1 | ok |
 
