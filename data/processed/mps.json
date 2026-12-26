@@ -15,49 +15,49 @@
     "sansad_status": "Sitting",
     "identity_review_status": "cross_checked",
     "profile": {
-      "age": 65,
+      "age": 66,
       "gender": "Male",
       "education": "Graduate",
       "term_number": "First Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/praveen-khandelwal",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/praveen-khandelwal.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/praveen-khandelwal.html",
         "licence": "CC BY 4.0"
       }
     },
     "performance": {
       "status": "reported",
       "attendance_pct": 99,
-      "debates": 4,
+      "debates": 5,
       "questions": 40,
       "private_member_bills": 0,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
-          "attendance_pct": 85,
-          "debates": 21.5,
-          "questions": 120,
+          "attendance_pct": 86,
+          "debates": 22.3,
+          "questions": 122,
           "private_member_bills": 0.4
         },
         "state": {
           "attendance_pct": 96,
-          "debates": 20.2,
-          "questions": 172,
+          "debates": 20.7,
+          "questions": 175,
           "private_member_bills": 0.5
         }
       },
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/praveen-khandelwal",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/praveen-khandelwal.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/praveen-khandelwal.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -438,12 +438,12 @@
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/5661",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/praveen-khandelwal",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -496,12 +496,12 @@
       "gender": "Male",
       "education": "Graduate",
       "term_number": "First Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/harsh-malhotra",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/harsh-malhotra.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/harsh-malhotra.html",
         "licence": "CC BY 4.0"
       }
     },
@@ -513,9 +513,9 @@
       "private_member_bills": null,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
           "attendance_pct": null,
@@ -533,8 +533,8 @@
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/harsh-malhotra",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/harsh-malhotra.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/harsh-malhotra.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -915,12 +915,12 @@
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/5563",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/harsh-malhotra",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -974,12 +974,12 @@
       "gender": "Female",
       "education": "Post Graduate and above",
       "term_number": "First Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bansuri-swaraj",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/bansuri-swaraj.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/bansuri-swaraj.html",
         "licence": "CC BY 4.0"
       }
     },
@@ -987,32 +987,32 @@
       "status": "reported",
       "attendance_pct": 95,
       "debates": 17,
-      "questions": 41,
+      "questions": 45,
       "private_member_bills": 0,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
-          "attendance_pct": 85,
-          "debates": 21.5,
-          "questions": 120,
+          "attendance_pct": 86,
+          "debates": 22.3,
+          "questions": 122,
           "private_member_bills": 0.4
         },
         "state": {
           "attendance_pct": 96,
-          "debates": 20.2,
-          "questions": 172,
+          "debates": 20.7,
+          "questions": 175,
           "private_member_bills": 0.5
         }
       },
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bansuri-swaraj",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/bansuri-swaraj.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/bansuri-swaraj.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -1393,12 +1393,12 @@
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/5588",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/bansuri-swaraj",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -1452,45 +1452,45 @@
       "gender": "Male",
       "education": "Post Graduate and above",
       "term_number": "Third Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manoj-tiwari",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/manoj-kumar-tiwari.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/manoj-kumar-tiwari.html",
         "licence": "CC BY 4.0"
       }
     },
     "performance": {
       "status": "reported",
-      "attendance_pct": 90,
-      "debates": 21,
-      "questions": 276,
+      "attendance_pct": 89,
+      "debates": 22,
+      "questions": 281,
       "private_member_bills": 3,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
-          "attendance_pct": 85,
-          "debates": 21.5,
-          "questions": 120,
+          "attendance_pct": 86,
+          "debates": 22.3,
+          "questions": 122,
           "private_member_bills": 0.4
         },
         "state": {
           "attendance_pct": 96,
-          "debates": 20.2,
-          "questions": 172,
+          "debates": 20.7,
+          "questions": 175,
           "private_member_bills": 0.5
         }
       },
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manoj-tiwari",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/manoj-kumar-tiwari.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/manoj-kumar-tiwari.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -1870,12 +1870,12 @@
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/4606",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/manoj-tiwari",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -1925,16 +1925,16 @@
     "sansad_status": "Sitting",
     "identity_review_status": "cross_checked",
     "profile": {
-      "age": 73,
+      "age": 74,
       "gender": "Male",
       "education": "Graduate",
       "term_number": "Sixth Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.goa.2026-11-01/shripad-yesso-naik.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.goa.2026-12-26/shripad-yesso-naik.html",
         "licence": "CC BY 4.0"
       }
     },
@@ -1946,9 +1946,9 @@
       "private_member_bills": null,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
           "attendance_pct": null,
@@ -1966,8 +1966,8 @@
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.goa.2026-11-01/shripad-yesso-naik.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.goa.2026-12-26/shripad-yesso-naik.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -2021,17 +2021,17 @@
       {
         "name": "Lok Sabha, Digital Sansad member API",
         "url": "https://sansad.in/api_ls/member?loksabha=18&page=1&size=100&state=Goa",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/273",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -2072,12 +2072,12 @@
       "gender": "Male",
       "education": "Graduate",
       "term_number": "First Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/yogender-chandoliya",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/yogender-chandolia.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/yogender-chandolia.html",
         "licence": "CC BY 4.0"
       }
     },
@@ -2085,32 +2085,32 @@
       "status": "reported",
       "attendance_pct": 97,
       "debates": 28,
-      "questions": 271,
+      "questions": 277,
       "private_member_bills": 0,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
-          "attendance_pct": 85,
-          "debates": 21.5,
-          "questions": 120,
+          "attendance_pct": 86,
+          "debates": 22.3,
+          "questions": 122,
           "private_member_bills": 0.4
         },
         "state": {
           "attendance_pct": 96,
-          "debates": 20.2,
-          "questions": 172,
+          "debates": 20.7,
+          "questions": 175,
           "private_member_bills": 0.5
         }
       },
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/yogender-chandoliya",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/yogender-chandolia.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/yogender-chandolia.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -2489,12 +2489,12 @@
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/5587",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/yogender-chandoliya",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -2546,49 +2546,49 @@
     "sansad_status": "Sitting",
     "identity_review_status": "cross_checked",
     "profile": {
-      "age": 73,
+      "age": 74,
       "gender": "Male",
       "education": "Graduate",
       "term_number": "First Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramvir-singh-bidhuri",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/ramvir-singh-bidhuri.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/ramvir-singh-bidhuri.html",
         "licence": "CC BY 4.0"
       }
     },
     "performance": {
       "status": "reported",
       "attendance_pct": 100,
-      "debates": 30,
-      "questions": 169,
+      "debates": 31,
+      "questions": 172,
       "private_member_bills": 0,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
-          "attendance_pct": 85,
-          "debates": 21.5,
-          "questions": 120,
+          "attendance_pct": 86,
+          "debates": 22.3,
+          "questions": 122,
           "private_member_bills": 0.4
         },
         "state": {
           "attendance_pct": 96,
-          "debates": 20.2,
-          "questions": 172,
+          "debates": 20.7,
+          "questions": 175,
           "private_member_bills": 0.5
         }
       },
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramvir-singh-bidhuri",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/ramvir-singh-bidhuri.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/ramvir-singh-bidhuri.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -2969,12 +2969,12 @@
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/5543",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramvir-singh-bidhuri",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -3028,45 +3028,45 @@
       "gender": "Male",
       "education": "Graduate",
       "term_number": "First Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.goa.2026-11-01/viriato-fernandes.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.goa.2026-12-26/viriato-fernandes.html",
         "licence": "CC BY 4.0"
       }
     },
     "performance": {
       "status": "reported",
-      "attendance_pct": 87,
-      "debates": 28,
-      "questions": 84,
+      "attendance_pct": 88,
+      "debates": 29,
+      "questions": 85,
       "private_member_bills": 1,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
-          "attendance_pct": 85,
-          "debates": 21.5,
-          "questions": 120,
+          "attendance_pct": 86,
+          "debates": 22.3,
+          "questions": 122,
           "private_member_bills": 0.4
         },
         "state": {
-          "attendance_pct": 87,
-          "debates": 28,
-          "questions": 84,
+          "attendance_pct": 88,
+          "debates": 29,
+          "questions": 85,
           "private_member_bills": 1
         }
       },
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.goa.2026-11-01/viriato-fernandes.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.goa.2026-12-26/viriato-fernandes.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -3120,17 +3120,17 @@
       {
         "name": "Lok Sabha, Digital Sansad member API",
         "url": "https://sansad.in/api_ls/member?loksabha=18&page=1&size=100&state=Goa",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/5710",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
@@ -3169,16 +3169,16 @@
     "sansad_status": "Sitting",
     "identity_review_status": "cross_checked",
     "profile": {
-      "age": 53,
+      "age": 54,
       "gender": "Female",
       "education": "Post Graduate and above",
       "term_number": "First Term",
-      "as_of": "2026-11-01",
+      "as_of": "2026-12-26",
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kamaljeet-sehrawat",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/kamaljeet-sehrawat.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/kamaljeet-sehrawat.html",
         "licence": "CC BY 4.0"
       }
     },
@@ -3186,32 +3186,32 @@
       "status": "reported",
       "attendance_pct": 96,
       "debates": 21,
-      "questions": 235,
+      "questions": 237,
       "private_member_bills": 0,
       "period": {
         "from": "2024-06-24",
-        "to": "2026-08-13"
+        "to": "2026-12-23"
       },
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-23",
       "prs_averages": {
         "national": {
-          "attendance_pct": 85,
-          "debates": 21.5,
-          "questions": 120,
+          "attendance_pct": 86,
+          "debates": 22.3,
+          "questions": 122,
           "private_member_bills": 0.4
         },
         "state": {
           "attendance_pct": 96,
-          "debates": 20.2,
-          "questions": 172,
+          "debates": 20.7,
+          "questions": 175,
           "private_member_bills": 0.5
         }
       },
       "source": {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kamaljeet-sehrawat",
-        "retrieved_at": "2026-11-01",
-        "raw_file": "data/raw/prs.delhi.2026-11-01/kamaljeet-sehrawat.html",
+        "retrieved_at": "2026-12-26",
+        "raw_file": "data/raw/prs.delhi.2026-12-26/kamaljeet-sehrawat.html",
         "licence": "CC BY 4.0"
       },
       "review_status": "parsed"
@@ -3592,12 +3592,12 @@
       {
         "name": "Lok Sabha, Digital Sansad",
         "url": "https://sansad.in/api_ls/member/5565",
-        "retrieved_at": "2026-11-01"
+        "retrieved_at": "2026-12-26"
       },
       {
         "name": "PRS Legislative Research",
         "url": "https://prsindia.org/mptrack/18th-lok-sabha/kamaljeet-sehrawat",
-        "retrieved_at": "2026-11-01",
+        "retrieved_at": "2026-12-26",
         "licence": "CC BY 4.0"
       },
       {
